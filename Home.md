@@ -4,8 +4,8 @@
 💡 Hanasset 프로젝트의 백엔드 개발 프로세스에 대해 설명하고 있는 문서입니다.
 
 ## 그라운드 룰
-- **[오만내만]** 팀 소개
-- **[오만내만]** 팀 규칙
+- [**[OMNM]** 팀 소개](https://github.com/Hanaro-OMNM/Hanasset-BE/wiki/%5BOMNM%5D-%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- **[OMNM]** 팀 규칙
 - Git + Jira 활용 전략
 - 깃허브 컨벤션
 - 코드 컨벤션
