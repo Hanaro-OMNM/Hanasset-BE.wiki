@@ -22,7 +22,7 @@
 ## 팀 문서 & 피드백
 - [기획 문서](https://github.com/Hanaro-OMNM/Hanasset-BE/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C)
 - [일정 관리 및 주간 보고](https://github.com/Hanaro-OMNM/Hanasset-BE/wiki/%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%EC%A3%BC%EA%B0%84-%EB%B3%B4%EA%B3%A0)
-- [하나은행 현직자 피드백](https://github.com/Hanaro-OMNM/Hanasset-BE/wiki/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%ED%98%84%EC%A7%81%EC%9E%90-%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [피드백 정리](https://github.com/Hanaro-OMNM/Hanasset-BE/wiki/%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%ED%98%84%EC%A7%81%EC%9E%90-%ED%94%BC%EB%93%9C%EB%B0%B1)
 
 ## 발표 자료
 👩‍🏫 [4팀_OMNM.pdf](https://github.com/user-attachments/files/18309822/4._OMNM.pdf)
