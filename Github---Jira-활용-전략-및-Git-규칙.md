@@ -141,5 +141,9 @@ jobs: # 3
     <img width="500" alt="스크린샷 2025-01-06 16 56 29" src="https://github.com/user-attachments/assets/aff5fe8b-1f8a-423f-ae18-2a9a5deb4542" />
  
   - 적극적인 이모지 활용은 모두에게 힘이 됩니다.
+
+    <img width="500" alt="스크린샷 2024-11-19 23 49 25" src="https://github.com/user-attachments/assets/e1736645-b7b4-4360-adc3-b93d5ed5fc0f" />
+
+
 - 모르는 건 바로 물어봅시다.
 - merge 이후에는 브로드캐스팅~
